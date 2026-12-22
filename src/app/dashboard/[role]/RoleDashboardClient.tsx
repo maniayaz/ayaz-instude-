@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { Bell, BookOpen, CalendarCheck, ChevronDown, GraduationCap, LayoutDashboard, LogOut, Mail, Menu, MessageCircle, Mic, MicOff, Search, Send, Settings, TrendingUp, UserRound, UsersRound, Volume2, WalletCards, X, Plus } from "lucide-react";
+import { Bell, BookOpen, CalendarCheck, ChevronDown, GraduationCap, LayoutDashboard, LogOut, Mail, Menu, MessageCircle, Mic, MicOff, Send, Settings, TrendingUp, UserRound, UsersRound, Volume2, WalletCards, X, Plus } from "lucide-react";
 import { loadSuccessStories, saveSuccessStories, type SuccessStory } from "@/lib/success-stories";
 import { COURSE_APPLICATIONS_STORAGE_KEY, COURSE_APPLICATIONS_UPDATED_EVENT, loadCourseApplications, type CourseApplication } from "@/lib/course-applications";
 import { loadStudentTalents, saveStudentTalents, type StudentTalent } from "@/lib/student-talents";
@@ -67,7 +67,6 @@ const romanUrduTranslations: Record<string, string> = {
   "Admin": "Admin",
   "Settings": "Settings",
   "Log out": "Logout",
-  "Search anything...": "Kuch bhi talash karein...",
   "Good morning": "Assalam-o-Alaikum",
   "Total Students": "Kul students",
   "Total Teachers": "Kul ustad",
@@ -420,7 +419,6 @@ export default function RoleDashboardClient({ role }: { role: string }) {
       <section className={`role-dashboard-main ${mobileOpen ? "mobile-menu-open" : ""}`}>
         <header>
           <button className="role-menu-button" onClick={() => setMobileOpen(true)}><Menu size={20} /></button>
-          <div className="role-search"><Search size={17} /><input placeholder={t("Search anything...")} /></div>
           <div className="role-header-actions">
             <a className="role-contact" href="https://wa.me/923099675642" target="_blank" rel="noreferrer" aria-label="WhatsApp"><MessageCircle size={17} /></a>
             <a className="role-contact" href="mailto:maniayaz84@gmail.com" aria-label="Email"><Mail size={17} /></a>

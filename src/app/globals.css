@@ -430,8 +430,6 @@ tbody tr:last-child td { border-bottom: 0; }
 .role-progress span { color:#ddb2bd;font-size:11px; }
 
 .role-dashboard-main header { height:72px;background:#47091a;border-bottom:1px solid #631729;padding:0 28px; }
-.role-search { width:min(360px,42vw);height:40px;border:1px solid #792239;border-radius:9px;background:#5b1224;display:flex;align-items:center;gap:8px;padding:0 11px;color:#ddb2bd; }
-.role-search input { flex:1;min-width:0;border:0;outline:0;background:transparent;color:#fff5f7;font-size:12px; }
 .role-header-actions { display:flex;align-items:center;gap:9px; }
 .role-notification { position:relative;width:38px;height:38px;border:1px solid #792239;border-radius:9px;background:#5b1224;color:#f1c8d1;display:grid;place-items:center; }
 .role-notification i { position:absolute;width:7px;height:7px;border:2px solid #47091a;border-radius:50%;background:#ef4444;right:7px;top:7px; }
@@ -616,7 +614,6 @@ tbody tr:last-child td { border-bottom: 0; }
   .role-menu-button { display:grid;width:38px;height:38px;border:1px solid #792239;border-radius:9px;background:#5b1224;color:#f1c8d1;place-items:center; }
   .role-dashboard-main.mobile-menu-open .role-menu-button { display:none; }
   .role-dashboard-main header { gap:10px;padding:0 16px; }
-  .role-search { flex:1;width:auto; }
   .role-profile-button span { display:none; }
   .role-profile-button svg { display:none; }
   .role-welcome { min-height:140px;padding:20px 18px; }
@@ -716,7 +713,6 @@ html[data-theme="light"] .student-modal {
 html[data-theme="light"] .search-box,
 html[data-theme="light"] .language-button,
 html[data-theme="light"] .icon-button,
-html[data-theme="light"] .role-search,
 html[data-theme="light"] .role-notification,
 html[data-theme="light"] .role-profile-button,
 html[data-theme="light"] .period-button,
